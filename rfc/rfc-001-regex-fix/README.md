@@ -15,3 +15,9 @@ Run the local idempotent evaluation loop using:
 ```bash
 pytest test_bench.py
 ```
+
+If you are at the root of the repo `nexus-sandbox`, you can run:
+
+```bash
+pytest rfc/rfc-001-regex-fix/test_bench.py
+```
