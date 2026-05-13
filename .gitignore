@@ -1,0 +1,32 @@
+# Dossiers Python temporaires
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cache de tests
+.pytest_cache/
+
+# Dossiers spécifiques aux systèmes d'exploitation
+.DS_Store
+Thumbs.db
+
+# Fichiers générés (PDF, HTML, etc.)
+*.html
+*.pdf
+*.log
+
+# Dossiers de build ou de sortie
+docs/
+site/
+build/
+dist/
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Fichiers temporaires d'éditeurs
+*~
+*.swp
+*.swo   
